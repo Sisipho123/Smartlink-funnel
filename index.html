@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sisipho M Online</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: url('background.png') no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .overlay {
+      background-color: rgba(0, 64, 64, 0.85);
+      color: white;
+      padding: 40px;
+      border-radius: 12px;
+      text-align: center;
+      max-width: 400px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+    h1 {
+      margin-bottom: 10px;
+      font-size: 28px;
+    }
+    p {
+      margin: 10px 0;
+      font-size: 16px;
+    }
+    .cta-button {
+      margin-top: 20px;
+      padding: 12px 24px;
+      font-size: 16px;
+      background-color: teal;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .cta-button:hover {
+      background-color: #007777;
+    }
+    .social-icons {
+      margin-top: 20px;
+    }
+    .social-icons img {
+      width: 30px;
+      height: 30px;
+      margin: 0 8px;
+      opacity: 0.9;
+    }
+    .hidden-field {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <h1>Sisipho M Online</h1>
+    <p>Entrepreneur, Digital Strategist, Passive Income Builder.</p>
+    <p>Discover how thousands are earning online – without spending a cent.</p>
+
+    <!-- Honeypot field -->
+    <input type="text" name="email" class="hidden-field" autocomplete="off" />
+
+    <!-- CTA Button -->
+    <button class="cta-button" onclick="redirectUser()">Continue</button>
+
+    <!-- Social Icons -->
+    <div class="social-icons">
+      <img src="https://img.icons8.com/ios-glyphs/30/FFFFFF/facebook-f.png" alt="facebook-f"/>
+      <img src="https://img.icons8.com/ios-glyphs/30/FFFFFF/twitter--v1.png" alt="twitter--v1"/>
+      <img src="https://img.icons8.com/ios-glyphs/30/FFFFFF/instagram-new.png" alt="instagram"/>
+    </div>
+  </div>
+
+  <script>
+    let mouseMoved = false;
+    document.addEventListener('mousemove', () => {
+      mouseMoved = true;
+    });
+
+    function redirectUser() {
+      if (!mouseMoved) {
+        alert("Please interact with the page before continuing.");
+        return;
+      }
+      window.location.href = "https://flighttraditional.com/hurvjtwdsd?key=ebae30bf83c5fcf95eb2b1e79d5c58c3";
+    }
+  </script>
+</body>
+</html>
